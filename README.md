@@ -1,5 +1,4 @@
-<img width="1920" height="919" alt="image" src="https://github.com/user-attachments/assets/90f5a20f-fd68-4d73-b7a2-f15d6b69f8e4" /><img width="1014" height="625" alt="image" src="https://github.com/user-attachments/assets/95f970a7-aef8-4095-9194-8256437ec250" /><div align="center">
-
+<div align="center">
 <img src="assets/ayu-banner.svg" width="100%" alt="AYU">
 
 ## Hi, I'm Fall AnoTher 👋
