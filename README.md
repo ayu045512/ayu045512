@@ -28,6 +28,10 @@
 </a>
 
 <br><br>
+<div align="center">
+  <img src="assets/ayu-desktop.png" width="100%" alt="阿虞桌面实际效果">
+</div>
+<br><br>
 
 <a href="https://github.com/ayu045512/ayu-desktop/releases">
 <img src="https://img.shields.io/badge/下载预发行版-2563EB?style=for-the-badge&logo=github&logoColor=white">
