@@ -23,7 +23,7 @@
 <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows11&logoColor=white">
 <img src="https://img.shields.io/badge/C%2B%2B-Native-00599C?style=flat-square&logo=cplusplus&logoColor=white">
 <img src="https://img.shields.io/badge/License-AGPL--3.0-8B5CF6?style=flat-square">
-<img src="https://img.shields.io/github/downloads/ayu045512/ayu-desktop/Ayu-Desktop-1.0.0-x64-Setup.exe?displayAssetName=false&label=Downloads&color=2563eb&style=flat-square" alt="安装包下载量">
+<img src="https://img.shields.io/github/downloads/ayu045512/ayu-desktop/Ayu-Desktop-1.0.0-x64-Setup.exe?displayAssetName=false&label=Downloads&color=2563eb&style=flat-square" alt="安装包下载量"> 
 <a href="https://github.com/ayu045512/ayu-desktop/actions">
 <img src="https://github.com/ayu045512/ayu-desktop/actions/workflows/windows.yml/badge.svg" alt="Build status">
 </a>
