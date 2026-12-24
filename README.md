@@ -52,6 +52,20 @@
 
 [项目主页](https://github.com/ayu045512/ayu-desktop) · [版本下载](https://github.com/ayu045512/ayu-desktop/releases) · [隐私政策](https://github.com/ayu045512/ayu-desktop/blob/main/PRIVACY.md)
 
+## 🎵 Folia 主题与模组
+
+| 音源胶囊与队列封面 | 阿虞 · 沉浸播放页 |
+| :---: | :---: |
+| <a href="https://github.com/ayu045512/Folia---Home-Playlists-Top-Capsule-Entrance"><img src="https://raw.githubusercontent.com/ayu045512/Folia---Home-Playlists-Top-Capsule-Entrance/main/preview.jpg" width="100%" alt="音源胶囊"></a> | <a href="https://github.com/ayu045512/Folia---immersive-playback-page"><img src="https://raw.githubusercontent.com/ayu045512/Folia---immersive-playback-page/main/preview.png" width="100%" alt="沉浸播放页"></a> |
+| 首页音源切换、队列歌曲封面 | 沉浸式播放界面、歌词及播放控制 |
+| [查看项目](https://github.com/ayu045512/Folia---Home-Playlists-Top-Capsule-Entrance) | [查看项目](https://github.com/ayu045512/Folia---immersive-playback-page) |
+
+<div align="center">
+
+[查看我的全部开源项目 →](https://github.com/ayu045512?tab=repositories)
+
+</div>
+
 ---
 
 <div align="center">
