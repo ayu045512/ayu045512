@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/ayu-banner.svg" width="100%" alt="AYU">
 
-## Hi, I'm Fall AnoTher 👋
+## Hi, I'm Ayu_Sama 👋
 
 开源项目 · 桌面美化 · 交互设计
 
