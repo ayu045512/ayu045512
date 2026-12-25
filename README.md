@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/ayu-banner.png" width="100%" alt="AYU">
+<img src="assets/ayu-banner-optimized.webp" width="100%" alt="AYU">
 
 ## Hi, I'm Ayu_Sama 👋
 
